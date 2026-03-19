@@ -1,0 +1,21 @@
+.form-components{
+    background-color: #f4f4f4;
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid #333;
+}
+
+.form-components h3{
+    color: darkblue;
+    text-align: center;
+}
+
+.form-components dt{
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.form-components dd{
+    margin-left: 20px;
+    color: #444;
+}
